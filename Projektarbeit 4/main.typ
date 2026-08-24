@@ -30,6 +30,8 @@
   // for more options check the package documentation (https://typst.app/universe/package/supercharged-dhbw)
 )
 
+#set text(hyphenate: false)
+
 //Einleitung
 #include "Texte/0_Einleitung/2_Introduction.typ"
 

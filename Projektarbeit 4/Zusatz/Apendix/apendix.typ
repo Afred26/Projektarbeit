@@ -1,6 +1,7 @@
 #import "@local/templat-projektarbeit:0.1.18": *
 #import "../../Zusatz/acronyms.typ": acronyms
 
+#set text(hyphenate: false)
 
 #figure(
   pdf.attach("CT Calculation EXCEL vs SECP.pdf", description:"CT Calculation Excel"),

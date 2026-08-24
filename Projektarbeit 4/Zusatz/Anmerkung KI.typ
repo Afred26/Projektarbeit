@@ -1,3 +1,5 @@
+#set text(hyphenate: false)
+
 #figure(
   caption: [Overview of AI-based tools used in this thesis],
   table(
