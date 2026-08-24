@@ -20,7 +20,7 @@
 
 #figure(
   pdf.attach("RET670_S26_Requirements.pdf", description: "RET670 Application manual Section 26 Requirements"),
-  caption: [RET670 Requirements],
+  caption: [RET670 Requirements #cite(<RET670_Application_Manual>)],
   kind: "attachment",
   supplement: "Attachment",
   numbering: "A"
@@ -28,7 +28,7 @@
 
 #figure(
   pdf.attach("RED670_S26_Requirements.pdf", description: "RED670 Application manual Section 26 Requirements"),
-  caption: [RED670 Requirements],
+  caption: [RED670 Requirements #cite(<RED670_Application_Manual>)],
   kind: "attachment",
   supplement: "Attachment",
   numbering: "A"
@@ -36,7 +36,7 @@
 
 #figure(
   pdf.attach("REF650_S22_Requirements.pdf", description: "REF650 Technical guide Section 22 Requirements"),
-  caption: [REF650 Requirements],
+  caption: [REF650 Requirements #cite(<REF650_Technical_Guide>)],
   kind: "attachment",
   supplement: "Attachment",
   numbering: "A"
@@ -44,7 +44,7 @@
 
 #figure(
   pdf.attach("REF630_S4_Requirements.pdf", description: "REF630 Application manual Section 4 Requirements"),
-  caption: [REF630 Requirements],
+  caption: [REF630 Requirements #cite(<REF630_manual>)],
   kind: "attachment",
   supplement: "Attachment",
   numbering: "A"
@@ -52,7 +52,7 @@
 
 #figure(
   pdf.attach("SECP User Manual.pdf", description: "SECP User Manual"),
-  caption: [SECP User Manual],
+  caption: [SECP User Manual #cite(<SECP_User_Manual>)],
   kind: "attachment",
   supplement: "Attachment",
   numbering: "A"

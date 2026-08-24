@@ -53,7 +53,7 @@ In its structure, the #acr("SECP") detailed report is highly traceable. For each
 *Answer to RQ2.*\
 The generated report supports traceability in its form: Formulae, intermediate values and normative references are present and the calculation path can be followed end to end. At specific points, however, the content does not live up to this form, most importantly where the printed transformer differential formula diverges from the RET670 requirement it cites. The traceability defect and the correctness defect of RQ1 thus share a single root cause in the transformer differential branch.
 
-== RQ3 - Coverage & Appropriateness
+== RQ3 - Coverage & Appropriateness <assesment_RQ3>
 
 Overcurrent protection is the case in which #acr("SECP") does not cover the required device. The REF650 required for the relevant planning work is not selectable in the #acr("CT") and #acr("VT") adequacy check module. The only overcurrent option offered is the REF630. The question is therefore whether the dimensioning basis that #acr("SECP") applies through the REF630 substitute is equivalent to and no less onerous than, the #acr("CT") requirement published for the required REF650. Both devices pursue the same objective, namely that the #acr("CT") must reproduce the relevant fault current accurately enough for the protection function to operate, but they express that requirement through different verification quantities.
 

@@ -2,7 +2,7 @@
 #import "../../Zusatz/acronyms.typ": acronyms
 #set text(hyphenate: false)
 
-= Reference Calculation for Independent Verification
+= Reference Calculation for Independent Verification <model>
 
 The independent calculation was implemented in Microsoft Excel to compare selected #acr("CT") calculations from #acr("SECP") Global with the requirements published in the applicable protection device manuals. The Excel sheet contains the input data, intermediate calculations, required #acr("CT") performance, available #acr("CT") capability, suitability decisions and a consolidated comparison with the #acr("SECP") results. It covers transformer differential protection with the RET670 and line differential protection with the RED670. A separate overcurrent calculation is included as an exploratory comparison between the REF650 and REF630 dimensioning approaches.
 
@@ -76,17 +76,6 @@ The consolidated results sheet places the Excel and #acr("SECP") outputs next to
 
 
 == Verification and Limitations of the Reference Calculation
-
-/*Selected Excel results were checked by manually reproducing the available #acr("CT") capability, the total secondary circuit resistance, the transformer rated current, the through fault current and the protection specific criteria from the input data. These checks reproduced the values shown in the calculation sheets and confirmed that the implemented calculation sequence is consistent with the equations presented above.
-
-The consolidated results also allow the formula implementation to be checked across several #acr("CT") cores and voltage levels. In addition, the pass/fail status can be traced from the input values through the required and available limiting secondary #acr("emf").
-
-Nevertheless, the Excel sheet has not undergone a complete independent software validation. In particular, it does not contain automated input validity checks, protected formula cells, documented boundary value tests or an independently reviewed benchmark dataset.
-
-The Excel implementation is therefore considered a transparent and reproducible independent calculation for the investigated cases. It provides an appropriate basis for identifying numerical differences between #acr("SECP") and the device manual requirements, but it should not be interpreted as a universally validated #acr("CT") calculation tool.
-
-Transition resistances at terminal and disconnect connections were neglected in both the SECP calculations and the independent Excel reference calculation. Although this simplification is not strictly correct, its influence is negligible for the investigated cases. Based on the specified power loss of a Phoenix Contact test disconnect terminal block (1.31 W at 41 A), a terminal resistance of approximately 0.779 mΩ was estimated. Even assuming four terminal connections and applying an additional safety factor of 10, the resulting increase in the average secondary circuit resistance of 11.17 Ω is only approximately 0.28 %. The omission of terminal transition resistances is therefore not expected to have a measurable influence on the CT adequacy assessment.*/
-
 
 Selected Excel results were checked by manually reproducing the available #acr("CT") capability, the total secondary circuit resistance, the transformer rated current, the through-fault current and the protection-specific criteria from the input data. These checks reproduced the values shown in the calculation sheets and confirmed that the implemented calculation sequence is consistent with the equations presented above.
 
