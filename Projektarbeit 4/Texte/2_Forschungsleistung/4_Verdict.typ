@@ -1,4 +1,4 @@
-#import "@local/templat-projektarbeit:0.1.20": *
+#import "@local/templat-projektarbeit:0.1.21": *
 #import "../../Zusatz/acronyms.typ": acronyms
  
 
@@ -26,7 +26,7 @@ Before general customer delivery can be justified, improvements are required bot
 
 #pagebreak()
 
-== Answer to the Main #acr("RQ")
+== Answer to the Main #acrl("RQ")
 
 The results do not support the use of #acr("SECP")-generated #acr("CT") calculation reports for customer delivery in the investigated planning phase use case.
 
