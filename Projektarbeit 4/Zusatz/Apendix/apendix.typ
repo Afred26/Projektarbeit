@@ -3,8 +3,8 @@
 
 
 #figure(
-  pdf.attach("CT Calculation EXCEL vs SECP.pdf", description:"CT Calculation in Excel"),
-  caption: [CT Calculation in Excel],
+  pdf.attach("CT Calculation EXCEL vs SECP.pdf", description:"CT Calculation Excel"),
+  caption: [CT Calculation Excel],
   kind: "attachment",
   supplement: "Attachment",
   numbering: "A"
@@ -49,3 +49,11 @@
   supplement: "Attachment",
   numbering: "A"
 ) <REF630>
+
+#figure(
+  pdf.attach("SECP User Manual.pdf", description: "SECP User Manual"),
+  caption: [SECP User Manual],
+  kind: "attachment",
+  supplement: "Attachment",
+  numbering: "A"
+) <SECP_User_Manua>
