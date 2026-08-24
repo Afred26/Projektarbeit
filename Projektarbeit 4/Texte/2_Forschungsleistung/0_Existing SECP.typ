@@ -16,7 +16,7 @@ Within this module, #acr("CT") data are organised in a hierarchy of scenario, ba
 
 A calculation begins with a new or reused #acr("SECP") project, to which general project and document information is assigned, including identifiers, substation and customer data, voltage level, revision and the responsible persons. Each scenario contains the general system data and is subdivided into bays and #acr("CT") cores. Each core is assigned a protection application that determines the application specific input fields and the subsequent calculation sequence. @SECP shows this structure in the application for the example project: The tree view on the left reflects the hierarchy of revision, scenario and bay, here with line differential, transformer differential and overcurrent bays at the 220 kV, 150 kV and 33 kV levels. The main pane contains the general system data of the selected scenario and, below it, the core input table of the selected application, in this case line differential protection at the 33 kV level.
 
-#figure( caption: [Input view of the #acr("CT") and #acr("VT") adequacy check module in #acr("SECP") Global],
+#figure( caption: [Input view of the #acr("CT") line differential adequacy check module in #acr("SECP") Global],
   image("../../Bilder/main/Screenshot SECP.png"),
 )<SECP>
 
