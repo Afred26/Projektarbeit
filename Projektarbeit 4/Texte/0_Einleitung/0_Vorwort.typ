@@ -1,6 +1,6 @@
-#import "@local/templat-projektarbeit:0.1.18": *
+#import "@local/templat-projektarbeit:0.1.20": *
 #import "../../Zusatz/acronyms.typ": acronyms
-#set text(hyphenate: false)
+ 
 #set par(spacing: 2em)
 
 This thesis marks the conclusion of an important phase of my studies and reflects the knowledge, experience and insights I have gained throughout my practical training at Hitachi Energy.

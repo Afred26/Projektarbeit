@@ -1,10 +1,10 @@
-#import "@local/templat-projektarbeit:0.1.18": *
+#import "@local/templat-projektarbeit:0.1.20": *
 #import "../../Zusatz/acronyms.typ": acronyms
-#set text(hyphenate: false)
+ 
 
 = Reference Calculation for Independent Verification <model>
 
-The independent calculation was implemented in Microsoft Excel to compare selected #acr("CT") calculations from #acr("SECP") Global with the requirements published in the applicable protection device manuals. The Excel sheet contains the input data, intermediate calculations, required #acr("CT") performance, available #acr("CT") capability, suitability decisions and a consolidated comparison with the #acr("SECP") results. It covers transformer differential protection with the RET670 and line differential protection with the RED670. A separate overcurrent calculation is included as an exploratory comparison between the REF650 and REF630 dimensioning approaches.
+The independent calculation was implemented in Microsoft Excel to compare selected #acr("CT") calculations from #acr("SECP") with the requirements published in the applicable protection device manuals. The Excel sheet contains the input data, intermediate calculations, required #acr("CT") performance, available #acr("CT") capability, suitability decisions and a consolidated comparison with the #acr("SECP") results. It covers transformer differential protection with the RET670 and line differential protection with the RED670. A separate overcurrent calculation is included as an exploratory comparison between the REF650 and REF630 dimensioning approaches.
 
 The calculation is referred to as an independent reference calculation rather than a fully validated reference model. It is independent of the #acr("SECP") calculation logic, but its equations and assumptions still require verification against the relevant device manuals and standards.
 
@@ -17,6 +17,8 @@ For a class P or PR #acr("CT"), the available equivalent limiting secondary #acr
 $ E_("ALF,available") = "ALF" I_("sr") (R_("ct") + S_n / I_("sr")^2) $
 
 where $R_"ct"$ is the secondary winding resistance, $S_n$ is the rated #acr("CT") output and $I_"sr"$ is the rated secondary current.
+
+#pagebreak()
 
 The resistance relevant to the protection device requirements is
 
@@ -85,6 +87,6 @@ Nevertheless, the Excel sheet has not undergone a complete independent software 
 
 Like every engineering calculation, the reference calculation also relies on simplifying assumptions. One of these assumptions is the neglect of transition resistances at terminal and disconnect connections in the #acr("CT") secondary circuit. Although such resistances are physically present, their influence was assessed to be negligible for the investigated use case.
 
-An approximate transition resistance of $0.779 "mΩ"$ per connection was derived from the specified power loss of a Phoenix Contact test disconnect terminal block ($1.31 "W"$ at $41 "A")$. Assuming four terminal connections and applying an additional safety factor of 10 to account for ageing, contamination and contact degradation, the average secondary circuit resistance of the investigated cases would increase from $11.17 Ω$ to $11.21 Ω$ (approximately 0.28 %). The contribution is therefore insignificant compared with the overall secondary circuit resistance and the engineering margins applied in #acr("CT") dimensioning.
+An approximate transition resistance of 0.779 $"mΩ"$ per connection was derived from the specified power loss of a Phoenix Contact test disconnect terminal block (1.31 W at 41 A). Assuming four terminal connections and applying an additional safety factor of 10 to account for ageing, contamination and contact degradation, the average secondary circuit resistance of the investigated cases would increase from 11.17 $Ω$ to 11.21 $Ω$ (approximately 0.28 %). The contribution is therefore insignificant compared with the overall secondary circuit resistance and the engineering margins applied in #acr("CT") dimensioning.
 
 The Excel implementation is therefore considered a transparent and reproducible independent calculation for the investigated cases. It provides an appropriate basis for identifying numerical differences between #acr("SECP") and the device manual requirements, but it should not be interpreted as a universally validated #acr("CT") calculation tool.

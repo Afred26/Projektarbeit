@@ -1,8 +1,8 @@
-#import "@local/templat-projektarbeit:0.1.18": *
+#import "@local/templat-projektarbeit:0.1.20": *
 #import "Zusatz/acronyms.typ": acronyms
 
 #show: supercharged-dhbw.with(
-  title: "Validation and Quality Assessment of CT Calculations in SECP Global",
+  title: [Validation and Quality Assessment of #acrs("CT") Calculations in #acrs("SECP")], //"Validation and Quality Assessment of CT Calculations in SECP Global"
   authors: (
     (name: "Fredrik Schall", student-id: "1194924", course: "TEIT24EE1", course-of-studies: "Elektro- & Informationstechnik", company: (name: "Hitachi Energy The Netherlands B.V.", post-code: "3068 AX", city: "Rotterdam", country: "Netherlands")
     ),

@@ -1,28 +1,32 @@
-#import "@local/templat-projektarbeit:0.1.18": *
+#import "@local/templat-projektarbeit:0.1.20": *
 #import "../../Zusatz/acronyms.typ": acronyms
-#set text(hyphenate: false)
+ 
 
 = Releasability Verdict
 
-This chapter consolidates the findings of the four research questions and derives an overall releasability verdict for the investigated planning phase use case. The assessment considers not only numerical correctness, but also traceability, functional coverage and the suitability of the generated report for customer delivery.
+This chapter consolidates the findings of the four #acrpl("RQ") and derives an overall releasability verdict for the investigated planning phase use case. The assessment considers not only numerical correctness, but also traceability, functional coverage and the suitability of the generated report for customer delivery.
 
 == Overall Releasability Assessment
 
-The evaluation produced mixed results across the investigated quality dimensions. 
-
-For line differential protection, the numerical results showed very good agreement with the independent reference calculation. The observed deviations were small, conservative and did not affect any suitability decision within the investigated dataset. The implemented calculation basis was therefore found to be technically appropriate for the evaluated cases. 
+The evaluation produced mixed results across the investigated quality dimensions. For line differential protection, the numerical results showed very good agreement with the independent reference calculation. The observed deviations were small, conservative and did not affect any suitability decision within the investigated dataset. The implemented calculation basis was therefore found to be technically appropriate for the evaluated cases. 
 
 For transformer differential protection, the suitability decisions likewise remained unchanged, but the implemented criterion contains a systematic error caused by the double consideration of the secondary lead resistance. Although conservative in nature, this defect results in numerically incorrect required values and therefore reduces confidence in the generated engineering result and can lead to over dimensioned #acrpl("CT") with correspondingly increased procurement cost. 
 
 The overcurrent protection case revealed a different limitation: the required REF650 device cannot currently be represented in #acr("SECP") and equivalence of the available REF630 substitute could not be demonstrated. As a result, the required engineering assessment cannot presently be reproduced within the investigated workflow. These findings indicate that the quality of the implemented calculations varies depending on the protection function considered.
 
-The most significant limitation identified during the assessment, however, is not restricted to a single protection function. All investigated reports exhibited substantial deficiencies in formatting, readability and maintainability. While the reports provide the necessary calculation inputs, intermediate values and final verdicts, their practical use as customer facing engineering documents is impaired by layout inconsistencies, poor pagination, formatting artefacts and difficulties associated with editing large automatically generated Word documents. Furthermore, references to superseded standards are included in every generated report. These findings do not directly invalidate the engineering calculations, but they reduce the quality and professionalism of the delivered documentation and significantly increase the effort required for review and correction.
+The most significant limitation identified during the assessment, however, is not restricted to a single protection function. All investigated reports exhibited substantial deficiencies in formatting, readability and maintainability. While the reports provide the necessary calculation inputs, intermediate values and final verdicts, their practical use as customer facing engineering documents is impaired by layout inconsistencies, poor pagination, formatting artefacts and difficulties associated with editing large automatically generated Word documents. 
+
+Furthermore, references to superseded standards are included in every generated report. These findings do not directly invalidate the engineering calculations, but they reduce the quality and professionalism of the delivered documentation and significantly increase the effort required for review and correction.
 
 *Consequently, the assessment does not support a general release of #acr("SECP") generated #acr("CT") calculation reports for the investigated planning phase use case.* 
 
-The line differential implementation demonstrates that technically sound calculation results can already be produced for certain applications. Nevertheless, the presence of a calculation defect in the transformer differential function, the absence of the required REF650 implementation for overcurrent protection and the widespread report quality deficiencies prevent an overall release recommendation. Before general customer delivery can be justified, improvements are required both in the implementation of specific calculation functions and in the report generation process itself. The latter is particularly important because report quality issues affect all investigated applications regardless of the correctness of the underlying calculation.
+The line differential implementation demonstrates that technically sound calculation results can already be produced for certain applications. Nevertheless, the presence of a calculation defect in the transformer differential function, the absence of the required REF650 implementation for overcurrent protection and the widespread report quality deficiencies prevent an overall release recommendation. 
 
-== Answer to the Main Research Question
+Before general customer delivery can be justified, improvements are required both in the implementation of specific calculation functions and in the report generation process itself. The latter is particularly important because report quality issues affect all investigated applications regardless of the correctness of the underlying calculation.
+
+#pagebreak()
+
+== Answer to the Main #acr("RQ")
 
 The results do not support the use of #acr("SECP")-generated #acr("CT") calculation reports for customer delivery in the investigated planning phase use case.
 

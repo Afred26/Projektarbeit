@@ -1,12 +1,12 @@
-#import "@local/templat-projektarbeit:0.1.18": *
+#import "@local/templat-projektarbeit:0.1.20": *
 #import "../../Zusatz/acronyms.typ": acronyms
-#set text(hyphenate: false)
+ 
 
-= The #acr("SECP") Global #acr("CT") Calculation Process
+= The #acrs("SECP") #acr("CT") Calculation Process
 
-This chapter describes the current #acr("SECP") Global process for #acr("CT") calculations: The overall application, the #acr("CT") calculation workflow, the protection functions covered and the generation and content of the calculation reports. The description is limited to the functionality documented in the #acr("SECP") user manual and the structure observed in the available calculation reports.
+This chapter describes the current #acr("SECP") process for #acr("CT") calculations: The overall application, the #acr("CT") calculation workflow, the protection functions covered and the generation and content of the calculation reports. The description is limited to the functionality documented in the #acr("SECP") user manual and the structure observed in the available calculation reports.
 
-== Overview of #acr("SECP") Global
+== Overview of #acrs("SECP")
 
 #acr("SECP") is an offline application combining several substation engineering calculation modules, including conductor design and loading, lightning protection, #acr("CT") and #acr("VT") adequacy checks, battery and charger sizing, auxiliary transformer sizing and neutral grounding resistor sizing, with support for both SI and Imperial units. #acr("CT") calculations form part of the combined #acr("CT") and #acrs("VT") adequacy check module, which assesses the suitability of instrument transformers for selected protection or metering applications.
 
@@ -21,7 +21,7 @@ A calculation is organised within a hierarchy of scenario, bay, #acr("CT") core,
 Each core is assigned a protection application that determines the application-specific inputs and the corresponding adequacy check. @SECP shows the relay input window for the RED670 line differential application. The header identifies the selected core, application and relay type. The inputs are grouped into relay data, #acr("CT") data and cable data.
 
 #figure(
-  caption: [Relay input window for line differential protection with the RED670 in the #acr("CT") adequacy check module of #acr("SECP") Global],
+  caption: [Relay input window for line differential protection with the RED670 in the #acr("CT") adequacy check module of #acr("SECP")],
   image("../../Bilder/main/Screenshot SECP.png"),
 )<SECP>
 
@@ -29,12 +29,9 @@ The relay inputs contain the application-specific fault current quantities, time
 
 Based on these inputs, #acr("SECP") determines the secondary circuit characteristics and evaluates the protection-specific adequacy criteria. The reported output comprises intermediate calculation results, the required #acr("CT") performance, the available #acr("CT") capability and the resulting suitability decision. These quantities form the basis of the independent reference calculation in @model and the subsequent assessment presented in @assessment.
 
-The module supports CT checks for seven application categories:
-Overcurrent, line differential, transformer differential, high- or low-impedance busbar, distance, high- or low-impedance transformer restricted earth fault and metering, with up to three applications per core.
+The module supports CT checks for seven application categories: Overcurrent, line differential, transformer differential, high- or low-impedance busbar, distance, high- or low-impedance transformer restricted earth fault and metering, with up to three applications per core.
 
-The present assessment focuses on transformer differential protection, line differential protection and overcurrent protection. For the overcurrent planning case, the required REF650 application is not selectable in SECP. This limitation is examined as part of the coverage assessment in @assesment_RQ3.
-
-Since the adequacy criteria depend on the selected protection function and the secondary circuit parameters, any error in the processing of an input quantity propagates through the calculation chain and can influence the reported requirement and adequacy verdict. The traceability and correctness of this input-output relationship are therefore central aspects of the evaluation performed in this work.
+The present assessment focuses on transformer differential protection, line differential protection and overcurrent protection. For the overcurrent planning case, the required REF650 application is not selectable in SECP. This limitation is examined as part of the coverage assessment in @assesment_RQ3. Since the adequacy criteria depend on the selected protection function and the secondary circuit parameters, any error in the processing of an input quantity propagates through the calculation chain and can influence the reported requirement and adequacy verdict. The traceability and correctness of this input-output relationship are therefore central aspects of the evaluation performed in this work.
 
 //== Functions Covered by #acr("SECP")
 
